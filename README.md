@@ -269,9 +269,6 @@ Following [FY-0022][fy-0022], some checks of this repository are not released
 yet. Until they are:
 
 - REUSE runs locally before every pull request; an atom will provide it.
-- The first release of this action runs on a workflow-release that does not use
-  it yet; workflow-release and action-setup-nix adopt the library after that
-  release ([FY-0035][fy-0035]).
 
 ## License
 
@@ -293,8 +290,6 @@ yet. Until they are:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0030-actions-workflows-and-release-bot.md
 [fy-0034]:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0034-check-every-repository-with-workflow-check.md
-[fy-0035]:
-  https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0035-extract-logic-that-has-two-users.md
 [fy-0038]:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0038-roll-out-the-atoms.md
 [fy-0040]:
